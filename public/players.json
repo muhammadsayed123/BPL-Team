@@ -1,0 +1,134 @@
+[
+  {
+    "player_id": 1,
+    "player_img": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320/lsci/db/PICTURES/CMS/316600/316605.png",
+    "player_name": "Shakib Al Hasan",
+    "player_country": "Bangladesh",
+    "rating": 95,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Slow left-arm orthodox",
+    "price": 80000,
+    "playing_role": "All-rounder"
+  },
+  {
+    "player_id": 2,
+    "player_img": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320/lsci/db/PICTURES/CMS/316500/316593.png",
+    "player_name": "Tamim Iqbal",
+    "player_country": "Bangladesh",
+    "rating": 88,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "N/A",
+    "price": 70000,
+    "playing_role": "Batter"
+  },
+  {
+    "player_id": 3,
+    "player_img": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320/lsci/db/PICTURES/CMS/320400/320413.png",
+    "player_name": "Rashid Khan",
+    "player_country": "Afghanistan",
+    "rating": 98,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Legbreak googly",
+    "price": 95000,
+    "playing_role": "Bowler"
+  },
+  {
+    "player_id": 4,
+    "player_img": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320/lsci/db/PICTURES/CMS/353400/353434.png",
+    "player_name": "Towhid Hridoy",
+    "player_country": "Bangladesh",
+    "rating": 85,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Off break",
+    "price": 60000,
+    "playing_role": "Batter"
+  },
+  {
+    "player_id": 5,
+    "player_img": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320/lsci/db/PICTURES/CMS/319000/319047.png",
+    "player_name": "David Miller",
+    "player_country": "South Africa",
+    "rating": 90,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "N/A",
+    "price": 85000,
+    "playing_role": "Batter"
+  },
+  {
+    "player_id": 6,
+    "player_img": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320/lsci/db/PICTURES/CMS/322600/322684.png",
+    "player_name": "Mustafizur Rahman",
+    "player_country": "Bangladesh",
+    "rating": 87,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Left-arm fast-medium",
+    "price": 75000,
+    "playing_role": "Bowler"
+  },
+  {
+    "player_id": 7,
+    "player_img": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320/lsci/db/PICTURES/CMS/322600/322685.png",
+    "player_name": "Litton Das",
+    "player_country": "Bangladesh",
+    "rating": 86,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "N/A",
+    "price": 65000,
+    "playing_role": "Wicketkeeper-Batter"
+  },
+  {
+    "player_id": 8,
+    "player_img": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320/lsci/db/PICTURES/CMS/319900/319932.png",
+    "player_name": "Sunil Narine",
+    "player_country": "West Indies",
+    "rating": 92,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Off break",
+    "price": 90000,
+    "playing_role": "All-rounder"
+  },
+  {
+    "player_id": 9,
+    "player_img": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320/lsci/db/PICTURES/CMS/316600/316600.png",
+    "player_name": "Mahmudullah Riyad",
+    "player_country": "Bangladesh",
+    "rating": 84,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Off break",
+    "price": 55000,
+    "playing_role": "All-rounder"
+  },
+  {
+    "player_id": 10,
+    "player_img": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320/lsci/db/PICTURES/CMS/322200/322241.png",
+    "player_name": "Mohammad Rizwan",
+    "player_country": "Pakistan",
+    "rating": 94,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "N/A",
+    "price": 88000,
+    "playing_role": "Wicketkeeper-Batter"
+  },
+  {
+    "player_id": 11,
+    "player_img": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320/lsci/db/PICTURES/CMS/322600/322687.png",
+    "player_name": "Shoriful Islam",
+    "player_country": "Bangladesh",
+    "rating": 83,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Left-arm medium-fast",
+    "price": 50000,
+    "playing_role": "Bowler"
+  },
+  {
+    "player_id": 12,
+    "player_img": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_320/lsci/db/PICTURES/CMS/316500/316518.png",
+    "player_name": "Moeen Ali",
+    "player_country": "England",
+    "rating": 91,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Off break",
+    "price": 82000,
+    "playing_role": "All-rounder"
+  }
+]
