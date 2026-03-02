@@ -1,4 +1,4 @@
-import { Suspense } from 'react'
+import { Suspense, useState } from 'react'
 import './App.css'
 import AvailablePlayer from './assets/Components/AvailablePlayer/AvailablePlayer'
 import Navbar from './assets/Components/Navbar/Navbar'
@@ -9,17 +9,31 @@ const fetchPlayer=async()=>{
   return res.json()
 }
 
+const playerPromise=fetchPlayer()
+
 function App() {
 
-  const playerPromise=fetchPlayer()
+  const [toggle,setToggle]=useState(true)
+  const [availableBalance,setAvailableBalance]=useState(500000)
+  
 
   return ( 
     <>
-      <Navbar></Navbar>
-      <Suspense fallback={<span className="loading loading-dots loading-xl"></span>}>
-        <AvailablePlayer playerPromise={playerPromise}></AvailablePlayer>
-      </Suspense>
-      <SelectedPlayer></SelectedPlayer>
+      <Navbar availableBalance={availableBalance}></Navbar>
+        <div className='max-w-[1200px] mx-auto flex justify-between items-center mt-10 mb-7'>
+          <h1 className='font-bold text-2xl'>Available player</h1>
+          <div className=''>
+            <button onClick={()=>setToggle(true)} className={`py-3 px-4 border-1 border-gray-400 rounded-l-2xl border-r-0 ${toggle===true?"bg-[#E7FE29] font-bold":""}`}>Avalible</button>
+            <button onClick={()=>setToggle(false)} className={`py-3 px-4 border-1 border-gray-400 rounded-r-2xl border-l-0 ${toggle===false?"bg-[#E7FE29] font-bold":""}`}>Selected <span>(0)</span></button>
+          </div>
+        </div>
+      {
+        toggle===true?<Suspense fallback={<span className="loading loading-dots loading-xl"></span>}>
+        <AvailablePlayer availableBalance={availableBalance} setAvailableBalance={setAvailableBalance} playerPromise={playerPromise}></AvailablePlayer>
+        </Suspense>:<SelectedPlayer></SelectedPlayer>
+      }  
+      
+      
     </>
   )
 }

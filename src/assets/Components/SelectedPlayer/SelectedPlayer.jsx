@@ -2,8 +2,8 @@ import React from "react";
 
 const SelectedPlayer = () => {
   return (
-    <div>
-      
+    <div className="navbar max-w-[1200px] mx-auto">
+      selected
     </div>
   );
 };
