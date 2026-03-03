@@ -1,17 +1,31 @@
 import React, { useState } from "react";
 import userImg from "../../pic/Group.png";
 import flagImg from "../../pic/report-1.png";
+import { toast } from "react-toastify";
 
-const PlayerCard = ({ player,setAvailableBalance ,availableBalance}) => {
+const PlayerCard = ({
+  player,
+  setAvailableBalance,
+  availableBalance,
+  purchasedPlayer,
+  setPurchasedPlayer,
+}) => {
   const [isSelected, setIsSelected] = useState(false);
-  const handleSelected=(playerData)=>{
-    if(availableBalance<playerData.price){
-        alert('Tor tk sesh !!!')
-        return 
+  const handleSelected = (playerData) => {
+    if (purchasedPlayer.length === 6) {
+      toast("6 player already selected ...");
+      return;
     }
-        setIsSelected(true) 
-        setAvailableBalance(availableBalance-playerData.price)
-  }
+    if (availableBalance < playerData.price) {
+      
+      toast("Tor tk sesh !!!");
+      return;
+    }
+    setIsSelected(true);
+    setAvailableBalance(availableBalance - playerData.price);
+    setPurchasedPlayer([...purchasedPlayer, playerData]);
+  };
+
   return (
     <div className="card bg-base-100 shadow-sm p-4">
       <figure>
@@ -46,9 +60,13 @@ const PlayerCard = ({ player,setAvailableBalance ,availableBalance}) => {
           <h1 className="font-semibold">
             Price:$ <span>{player.price}</span>
           </h1>
-          <button disabled={isSelected} onClick={()=> {
-            handleSelected(player)
-          }} className="btn">
+          <button
+            disabled={isSelected}
+            onClick={() => {
+              handleSelected(player);
+            }}
+            className="btn"
+          >
             {isSelected === true ? "Selected" : "Choose player"}
           </button>
         </div>
